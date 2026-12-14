@@ -60,3 +60,12 @@ If you want to learn more about building native executables, please consult <htt
 Easily start your REST Web Services
 
 [Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
+
+## Development environment
+
+- Raspberry Pi 5
+- Debian 13
+- Java 25
+- Quarkus 4.0.2
+- Maven Wrapper
+- Podman
